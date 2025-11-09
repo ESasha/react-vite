@@ -1,5 +1,5 @@
 import logo from './assets/react.svg';
-import './index .css';
+import './index.css';
 
 export const App = () => {
 	// Императивный стиль: вычисление текущего года
